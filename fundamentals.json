@@ -1,0 +1,39 @@
+{
+  "as_of": "2026-11-23",
+  "source": "TSY screen (TickerSymbolYOU), 23 Nov 2026",
+  "note": "Sales year-on-year and 2027 P/E are hand-entered from the TSY screenshot and are not fetched live. In the photo, the three right-hand columns (Sales Y/Y, Off High, 2027 P/E) were shifted up one row from NVIDIA downwards: NVIDIA's cells appeared blank, and 103% / -31% / 10x sat on Broadcom's row, with a leftover 23% / -28% / 17x below Google. We assigned those figures one row down. That alignment is confirmed by the Off High column: the shifted values match Yahoo 52-week closing highs as of the 23 Nov 2026 close (NVIDIA -31%, Broadcom -35%, TSMC -25%, and so on). NVIDIA at 103% sales growth and 10x 2027 earnings also matches TSY's usual thesis. SMH and VGT, being ETFs, have no sales or 2027 P/E figures. S&P 500's 15% / -7% / 17x stayed on the index row, which was aligned with the headers.",
+  "sales_yoy_pct": {
+    "SPY": 15,
+    "NVDA": 103,
+    "AVGO": 86,
+    "TSM": 41,
+    "AMD": 45,
+    "SMH": null,
+    "VGT": null,
+    "TSLA": -0.2,
+    "AMZN": 12,
+    "META": 26,
+    "MSFT": 19,
+    "AAPL": 12,
+    "GOOGL": 23
+  },
+  "pe_2027": {
+    "SPY": 17,
+    "NVDA": 10,
+    "AVGO": 16,
+    "TSM": 16,
+    "AMD": 25,
+    "SMH": null,
+    "VGT": null,
+    "TSLA": 191,
+    "AMZN": 24,
+    "META": 18,
+    "MSFT": 22,
+    "AAPL": 36,
+    "GOOGL": 17
+  },
+  "tags": {
+    "TSLA": "earnings shrinking",
+    "AMZN": "fails cash-flow test"
+  }
+}

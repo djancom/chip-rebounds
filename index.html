@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chip Stocks Led the Last 4 Rebounds</title>
+  <meta name="description" content="Which stocks led the bounce after the last four S&amp;P 500 crashes. Three-month price gains from each low, computed live from Yahoo Finance.">
+  <meta name="theme-color" content="#07111c">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%2307111c'/%3E%3Cpath d='M3 11 L6 7 L8.5 9.2 L13 4' fill='none' stroke='%232ec9b3' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-top">
+      <p class="kicker">S&amp;P 500 REBOUNDS · WHO LED</p>
+      <p class="brand">Yahoo Finance · price only</p>
+    </div>
+    <h1>Chip Stocks Led the Last 4 Rebounds</h1>
+    <p class="lede">3-month gain after each S&amp;P 500 low, plus revenue growth, drop from the 52-week high, and P/E on 2027 earnings.</p>
+    <p class="purpose">After each S&amp;P 500 crash, this page measures the next three months — price only — to show which stocks led the bounce.</p>
+  </header>
+
+  <section class="leaders" id="leaders" aria-live="polite">
+    <h2>Rebound leaders</h2>
+    <p class="leaders-note">Ranked by average 3-month gain after the four S&amp;P 500 lows, then by how often each beat the index.</p>
+    <ol class="leader-list" id="leader-list">
+      <li class="pending">Loading prices…</li>
+    </ol>
+  </section>
+
+  <section class="board" id="board">
+    <p class="swipe">On a phone, swipe the table sideways to see every rebound.</p>
+    <div class="table-wrap">
+      <table class="rebounds" id="table">
+        <thead>
+          <tr id="head-row">
+            <th class="name"> </th>
+            <th class="win"></th><th class="win"></th><th class="win"></th><th class="win"></th>
+            <th>Average</th>
+            <th>Beat S&amp;P</th>
+            <th>Sales Y/Y</th>
+            <th>Off high</th>
+            <th>2027 P/E</th>
+          </tr>
+        </thead>
+        <tbody id="tbody">
+          <tr><td class="name" colspan="10">Loading Yahoo daily prices…</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="legend"><span class="swatch beat"></span> Beat the S&amp;P 500 in that rebound &nbsp;·&nbsp; <span class="neg">Red</span> is a negative 3-month gain or a drop from the high.</p>
+  </section>
+
+  <footer class="foot">
+    <p id="status" class="status">Loading…</p>
+    <p class="credit">Inspired by <a href="https://www.youtube.com/@TickerSymbolYOU" rel="noopener noreferrer">@TickerSymbolYOU</a>. Our own page and calculations — not affiliated with TSY.</p>
+    <p class="methods">
+      Rebounds are the close on the S&amp;P 500 (SPY) low date to the close three calendar months later (about 61–64 trading days, price only, no dividends).
+      Lows are found in the data around March 2020, October 2022, April 2025 and March 2026, and the exact dates are shown in the column headers.
+      Off high is the latest close versus the 52-week high (highest daily high of the past 365 days).
+      Sales year-on-year and 2027 P/E are hand-entered from the TSY screen, as of 23 Nov 2026, in <a href="fundamentals.json">fundamentals.json</a>.
+      Prices come from Yahoo Finance through a Cloudflare Worker, refreshed when you open the page. Not investment advice.
+    </p>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
